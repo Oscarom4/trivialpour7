@@ -5,6 +5,7 @@
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": {
         "include": [
+            "lib/**/*.jar",
             "/home/nmn8215/resteasy-jaxrs-3.0.9.Final-all/resteasy-jaxrs-3.0.9.Final/lib/woodstox-core-asl-4.1.1.jar",
             "/home/nmn8215/resteasy-jaxrs-3.0.9.Final-all/resteasy-jaxrs-3.0.9.Final/lib/weld-se-2.1.0.Final.jar",
             "/home/nmn8215/resteasy-jaxrs-3.0.9.Final-all/resteasy-jaxrs-3.0.9.Final/lib/validation-api-1.1.0.Final.jar",
